@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="admin.pageTitle">GameRoulette — Адмін-панель</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <header id="app-header"></header>
+
+  <main class="section">
+    <div class="container" id="admin-page-root">
+      <div class="admin-topbar">
+        <div>
+          <span class="badge badge-primary" data-i18n="admin.badge">Адміністрування</span>
+          <h1 class="admin-title" data-i18n="admin.pageTitle">Панель адміністратора</h1>
+          <p class="text-muted" data-i18n="admin.pageSubtitle">Керування каталогом ігор, модерація коментарів та перегляд користувачів.</p>
+        </div>
+        <button type="button" class="btn btn-outline btn-sm" id="admin-reset-overrides-btn" data-i18n="admin.resetOverrides">
+          Скинути зміни до data/games.json
+        </button>
+      </div>
+
+      <!-- KPI Summary -->
+      <div class="admin-kpis" id="admin-kpis"></div>
+
+      <!-- Admin Navigation Tabs -->
+      <div class="admin-tabs" role="tablist" aria-label="Admin sections">
+        <button type="button" class="admin-tab is-active" data-admin-tab="games" role="tab" aria-selected="true" tabindex="0" data-i18n="admin.tab.games">
+          Ігри та форма
+        </button>
+        <button type="button" class="admin-tab" data-admin-tab="comments" role="tab" aria-selected="false" tabindex="-1" data-i18n="admin.tab.comments">
+          Модерація коментарів
+        </button>
+        <button type="button" class="admin-tab" data-admin-tab="users" role="tab" aria-selected="false" tabindex="-1" data-i18n="admin.tab.users">
+          Користувачі
+        </button>
+      </div>
+
+      <!-- Games & Form Tab -->
+      <section class="admin-panel" data-admin-panel="games" id="admin-panel-games" role="tabpanel">
+        <div class="admin-games-layout">
+          <!-- Add / Edit Game Form -->
+          <form class="admin-form-card" id="admin-game-form">
+            <div class="admin-card-head">
+              <h2 id="admin-form-heading" data-i18n="admin.form.addTitle">Додати гру</h2>
+              <button type="button" class="btn btn-ghost btn-sm" id="admin-cancel-edit-btn" hidden data-i18n="admin.form.cancelEdit">
+                Скасувати
+              </button>
+            </div>
+
+            <input type="hidden" id="game-edit-id">
+
+            <div class="form-group">
+              <label for="game-title" class="form-label" data-i18n="admin.field.title">Назва *</label>
+              <input type="text" id="game-title" class="form-control" required data-i18n-placeholder="admin.placeholder.title" placeholder="Наприклад: Catan">
+            </div>
+
+            <div class="admin-form-row">
+              <div class="form-group">
+                <label for="game-category" class="form-label" data-i18n="admin.field.category">Категорія *</label>
+                <select id="game-category" class="form-select" required>
+                  <option value="pc">PC</option>
+                  <option value="console">Console</option>
+                  <option value="board">Board</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="game-year" class="form-label" data-i18n="admin.field.year">Рік</label>
+                <input type="number" id="game-year" class="form-control" min="1950" max="2035" placeholder="2023">
+              </div>
+            </div>
+
+            <div class="admin-form-row">
+              <div class="form-group">
+                <label for="game-players-min" class="form-label" data-i18n="admin.field.playersMin">Гравців від</label>
+                <input type="number" id="game-players-min" class="form-control" min="1" max="100" value="1">
+              </div>
+
+              <div class="form-group">
+                <label for="game-players-max" class="form-label" data-i18n="admin.field.playersMax">Гравців до</label>
+                <input type="number" id="game-players-max" class="form-control" min="1" max="100" value="4">
+              </div>
+            </div>
+
+            <div class="admin-form-row">
+              <div class="form-group">
+                <label for="game-duration" class="form-label" data-i18n="admin.field.duration">Тривалість (хв)</label>
+                <input type="number" id="game-duration" class="form-control" min="1" max="2000" placeholder="60">
+              </div>
+
+              <div class="form-group">
+                <label for="game-complexity" class="form-label" data-i18n="admin.field.complexity">Складність (1–5)</label>
+                <select id="game-complexity" class="form-select">
+                  <option value="">—</option>
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3">3</option>
+                  <option value="4">4</option>
+                  <option value="5">5</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="game-genres" class="form-label" data-i18n="admin.field.genres">Жанри / теги (через кому)</label>
+              <input type="text" id="game-genres" class="form-control" placeholder="strategy, co-op, family">
+            </div>
+
+            <div class="form-group">
+              <label for="game-platforms" class="form-label" data-i18n="admin.field.platforms">Платформи (через кому)</label>
+              <input type="text" id="game-platforms" class="form-control" placeholder="PC, PS5, Steam Deck">
+            </div>
+
+            <div class="form-group">
+              <label for="game-cover-path" class="form-label" data-i18n="admin.field.coverPath">Обкладинка (шлях у img/ або URL)</label>
+              <input type="text" id="game-cover-path" class="form-control" placeholder="img/catan.jpg">
+            </div>
+
+            <div class="form-group">
+              <label for="game-cover-file" class="form-label" data-i18n="admin.field.coverFile">Або завантажити обкладинку (base64)</label>
+              <input type="file" id="game-cover-file" class="form-control" accept="image/*">
+              <div class="admin-cover-preview-wrap" id="admin-cover-preview-wrap" hidden>
+                <img id="admin-cover-preview" src="" alt="Cover preview" class="admin-cover-preview">
+                <button type="button" class="btn btn-ghost btn-sm" id="admin-clear-cover-btn" data-i18n="admin.field.clearCover">
+                  Очистити файл
+                </button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="game-source-url" class="form-label" data-i18n="admin.field.sourceUrl">Посилання на джерело</label>
+              <input type="url" id="game-source-url" class="form-control" placeholder="https://...">
+            </div>
+
+            <div class="form-group">
+              <label for="game-description" class="form-label" data-i18n="admin.field.description">Опис</label>
+              <textarea id="game-description" class="form-control" rows="4" data-i18n-placeholder="admin.placeholder.description" placeholder="Короткий опис гри..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="admin-submit-game-btn" data-i18n="admin.form.saveBtn">
+              Зберегти гру
+            </button>
+          </form>
+
+          <!-- Games Table Card -->
+          <div class="admin-table-card">
+            <div class="admin-card-head">
+              <h2 data-i18n="admin.table.gamesTitle">Список ігор</h2>
+              <input type="search" id="admin-game-search" class="form-control admin-search-input" data-i18n-placeholder="admin.placeholder.search" placeholder="Пошук за назвою...">
+            </div>
+
+            <div class="admin-table-responsive">
+              <table class="admin-table" id="admin-games-table">
+                <thead>
+                  <tr>
+                    <th data-i18n="admin.col.game">Гра</th>
+                    <th data-i18n="admin.col.category">Категорія</th>
+                    <th data-i18n="admin.col.players">Гравці</th>
+                    <th class="admin-col-opt" data-i18n="admin.col.duration">Час</th>
+                    <th class="admin-col-opt" data-i18n="admin.col.year">Рік</th>
+                    <th data-i18n="admin.col.actions">Дії</th>
+                  </tr>
+                </thead>
+                <tbody id="admin-games-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Comments Moderation Tab -->
+      <section class="admin-panel" data-admin-panel="comments" id="admin-panel-comments" role="tabpanel" hidden>
+        <div class="admin-table-card">
+          <div class="admin-card-head">
+            <h2 data-i18n="admin.comments.title">Коментарі користувачів</h2>
+          </div>
+
+          <div class="admin-table-responsive">
+            <table class="admin-table" id="admin-comments-table">
+              <thead>
+                <tr>
+                  <th data-i18n="admin.col.game">Гра</th>
+                  <th data-i18n="admin.col.author">Автор</th>
+                  <th data-i18n="admin.col.comment">Коментар</th>
+                  <th class="admin-col-opt" data-i18n="admin.col.date">Дата</th>
+                  <th data-i18n="admin.col.actions">Дії</th>
+                </tr>
+              </thead>
+              <tbody id="admin-comments-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Users Tab -->
+      <section class="admin-panel" data-admin-panel="users" id="admin-panel-users" role="tabpanel" hidden>
+        <div class="admin-table-card">
+          <div class="admin-card-head">
+            <h2 data-i18n="admin.users.title">Зареєстровані користувачі</h2>
+          </div>
+
+          <div class="admin-table-responsive">
+            <table class="admin-table" id="admin-users-table">
+              <thead>
+                <tr>
+                  <th data-i18n="admin.col.user">Користувач</th>
+                  <th data-i18n="auth.email">Email</th>
+                  <th data-i18n="admin.col.role">Роль</th>
+                  <th class="admin-col-opt" data-i18n="admin.col.date">Дата створення</th>
+                </tr>
+              </thead>
+              <tbody id="admin-users-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer id="app-footer"></footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/scroll-fade.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

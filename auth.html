@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameRoulette — Вхід та реєстрація</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <header id="app-header"></header>
+
+  <main class="section">
+    <div class="container">
+      <div class="auth-wrapper">
+        <div class="auth-card">
+          <div class="auth-header">
+            <span class="badge badge-primary">GameRoulette</span>
+            <h1 class="auth-title" data-i18n="auth.pageTitle">Акаунт гравця</h1>
+            <p class="auth-subtitle" data-i18n="auth.pageSubtitle">Увійди, створи профіль або віднови пароль для збереження обраних ігор, оцінок і коментарів.</p>
+          </div>
+
+          <!-- Auth Tabs -->
+          <div class="auth-tabs" role="tablist">
+            <button type="button" class="auth-tab is-active" data-auth-tab="login" role="tab" aria-selected="true" data-i18n="auth.tab.login">
+              Вхід
+            </button>
+            <button type="button" class="auth-tab" data-auth-tab="register" role="tab" aria-selected="false" data-i18n="auth.tab.register">
+              Реєстрація
+            </button>
+            <button type="button" class="auth-tab" data-auth-tab="reset" role="tab" aria-selected="false" data-i18n="auth.tab.reset">
+              Відновлення пароля
+            </button>
+          </div>
+
+          <div class="auth-feedback" id="auth-feedback" role="alert" hidden></div>
+
+          <!-- Login Form -->
+          <form class="auth-form" id="auth-login-form" data-auth-panel="login" novalidate>
+            <div class="form-group">
+              <label for="login-email" class="form-label" data-i18n="auth.email">Email</label>
+              <input type="email" id="login-email" class="form-control" placeholder="name@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="login-password" class="form-label" data-i18n="auth.password">Пароль</label>
+              <input type="password" id="login-password" class="form-control" placeholder="••••••••" minlength="6" required>
+            </div>
+
+            <button type="submit" class="btn btn-primary" data-i18n="auth.loginBtn">Увійти</button>
+
+            <div class="auth-divider">
+              <span data-i18n="auth.or">або</span>
+            </div>
+
+            <button type="button" class="btn btn-outline auth-google-btn" id="google-demo-btn" data-i18n="auth.googleDemoBtn">
+              Продовжити через Google
+            </button>
+            <p class="auth-demo-note" data-i18n="auth.googleDemoNote">
+              Демо-імітація входу: справжній Google OAuth потребує серверної частини (бекенду) для безпечного обміну токенів і перевірки сесій.
+            </p>
+
+            <div class="auth-hint" data-i18n="auth.demoAdminHint">
+              Демо-адмін: admin@gameroulette.com / Admin123
+            </div>
+          </form>
+
+          <!-- Register Form -->
+          <form class="auth-form" id="auth-register-form" data-auth-panel="register" hidden novalidate>
+            <div class="form-group">
+              <label for="register-username" class="form-label" data-i18n="auth.username">Ім’я користувача</label>
+              <input type="text" id="register-username" class="form-control" placeholder="Гравець" required>
+            </div>
+
+            <div class="form-group">
+              <label for="register-email" class="form-label" data-i18n="auth.email">Email</label>
+              <input type="email" id="register-email" class="form-control" placeholder="name@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="register-password" class="form-label" data-i18n="auth.password">Пароль</label>
+              <input type="password" id="register-password" class="form-control" placeholder="Мінімум 6 символів" minlength="6" required>
+            </div>
+
+            <div class="form-group">
+              <label for="register-password-confirm" class="form-label" data-i18n="auth.passwordConfirm">Підтвердження пароля</label>
+              <input type="password" id="register-password-confirm" class="form-control" placeholder="Повторіть пароль" minlength="6" required>
+            </div>
+
+            <button type="submit" class="btn btn-primary" data-i18n="auth.registerBtn">Створити акаунт</button>
+          </form>
+
+          <!-- Reset Password Form -->
+          <form class="auth-form" id="auth-reset-form" data-auth-panel="reset" hidden novalidate>
+            <div class="form-group">
+              <label for="reset-email" class="form-label" data-i18n="auth.email">Email</label>
+              <input type="email" id="reset-email" class="form-control" placeholder="name@example.com" required>
+            </div>
+
+            <div class="form-group" id="reset-new-password-group" hidden>
+              <label for="reset-new-password" class="form-label" data-i18n="auth.newPassword">Новий пароль</label>
+              <input type="password" id="reset-new-password" class="form-control" placeholder="Мінімум 6 символів" minlength="6" required>
+            </div>
+
+            <div class="form-group" id="reset-confirm-password-group" hidden>
+              <label for="reset-confirm-password" class="form-label" data-i18n="auth.passwordConfirm">Підтвердження пароля</label>
+              <input type="password" id="reset-confirm-password" class="form-control" placeholder="Повторіть новий пароль" minlength="6" required>
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="reset-submit-btn" data-i18n="auth.resetCheckBtn">
+              Перевірити email
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="app-footer"></footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

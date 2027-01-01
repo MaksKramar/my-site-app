@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameRoulette — Швидкий вибір гри</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <header id="app-header"></header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-card">
+          <div class="hero-glow hero-glow-left" aria-hidden="true"></div>
+          <div class="hero-glow hero-glow-right" aria-hidden="true"></div>
+
+          <span class="badge badge-cyan hero-badge" data-i18n="home.hero.badge">Твій ігровий навігатор</span>
+          <h1 class="hero-title" data-i18n="home.hero.title">Не знаєш, у що пограти? Крути рулетку ігор!</h1>
+          <p class="hero-subtitle" data-i18n="home.hero.subtitle">Обирай серед настільних, ПК та мобільних хітів за настроєм, жанром або вільним часом — або довірся випадку.</p>
+
+          <!-- Compact Quick-Random Bar -->
+          <form class="hero-picker-bar" id="hero-quick-picker">
+            <div class="hero-picker-field">
+              <label for="hero-category-select" class="visually-hidden" data-i18n="filter.category">Категорія</label>
+              <select id="hero-category-select" class="form-select">
+                <option value="all" data-i18n="filter.category.all">Будь-яка</option>
+                <option value="board" data-i18n="filter.category.board">Настільні</option>
+                <option value="pc" data-i18n="filter.category.pc">PC</option>
+                <option value="mobile" data-i18n="filter.category.mobile">Мобільні</option>
+              </select>
+            </div>
+
+            <div class="hero-picker-field">
+              <label for="hero-platform-select" class="visually-hidden" data-i18n="filter.platform">Платформа</label>
+              <select id="hero-platform-select" class="form-select">
+                <option value="all" data-i18n="filter.platform.all">Усі платформи</option>
+                <option value="Tabletop">Tabletop</option>
+                <option value="PC">PC</option>
+                <option value="Android">Android</option>
+                <option value="iOS">iOS</option>
+                <option value="PlayStation">PlayStation</option>
+                <option value="Xbox">Xbox</option>
+                <option value="Nintendo Switch">Nintendo Switch</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg hero-cta-btn" data-i18n="home.hero.ctaRandom">Обрати випадкову гру</button>
+          </form>
+
+          <div class="hero-secondary-actions">
+            <a href="catalog.html" class="btn btn-outline btn-sm" data-i18n="home.hero.ctaCatalog">Переглянути каталог</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Tiles -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="home.categories.title">Категорії ігор</h2>
+        </div>
+
+        <div class="category-tiles">
+          <a href="catalog.html?category=board" class="category-tile">
+            <div class="category-tile-icon">♟️</div>
+            <div class="category-tile-content">
+              <h3 data-i18n="home.cat.board.title">Настільні</h3>
+              <p data-i18n="home.cat.board.desc">Стратегії, вечіркові та сімейні ігри для компанії</p>
+            </div>
+            <span class="badge badge-primary" id="count-board">0</span>
+          </a>
+
+          <a href="catalog.html?category=pc" class="category-tile">
+            <div class="category-tile-icon">🖥️</div>
+            <div class="category-tile-content">
+              <h3 data-i18n="home.cat.pc.title">PC</h3>
+              <p data-i18n="home.cat.pc.desc">Масштабні RPG, шутери, інді-хіти та пісочниці</p>
+            </div>
+            <span class="badge badge-cyan" id="count-pc">0</span>
+          </a>
+
+          <a href="catalog.html?category=mobile" class="category-tile">
+            <div class="category-tile-icon">📱</div>
+            <div class="category-tile-content">
+              <h3 data-i18n="home.cat.mobile.title">Мобільні</h3>
+              <p data-i18n="home.cat.mobile.desc">Динамічні матчі, головоломки та пригоди у кишені</p>
+            </div>
+            <span class="badge badge-primary" id="count-mobile">0</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Carousel: Popular -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="home.section.popular">Популярне</h2>
+          <div class="carousel-controls">
+            <button type="button" class="btn-icon carousel-prev" data-target="carousel-popular" aria-label="Previous">←</button>
+            <button type="button" class="btn-icon carousel-next" data-target="carousel-popular" aria-label="Next">→</button>
+            <a href="catalog.html?sort=popular" class="btn btn-outline btn-sm" data-i18n="home.section.seeAll">Увесь каталог</a>
+          </div>
+        </div>
+        <div class="games-carousel" id="carousel-popular"></div>
+      </div>
+    </section>
+
+    <!-- Carousel: Quick Games (up to 30 min) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="home.section.quick">Швидкі ігри (до 30 хв)</h2>
+          <div class="carousel-controls">
+            <button type="button" class="btn-icon carousel-prev" data-target="carousel-quick" aria-label="Previous">←</button>
+            <button type="button" class="btn-icon carousel-next" data-target="carousel-quick" aria-label="Next">→</button>
+            <a href="picker.html?maxTime=30" class="btn btn-outline btn-sm" data-i18n="home.section.tryQuick">Рулетка до 30 хв</a>
+          </div>
+        </div>
+        <div class="games-carousel" id="carousel-quick"></div>
+      </div>
+    </section>
+
+    <!-- Carousel: Top Rated (Hidden until at least one user rating exists) -->
+    <section class="section" id="section-top-rated" hidden>
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="home.section.topRated">Найкраще оцінені</h2>
+          <div class="carousel-controls">
+            <button type="button" class="btn-icon carousel-prev" data-target="carousel-top-rated" aria-label="Previous">←</button>
+            <button type="button" class="btn-icon carousel-next" data-target="carousel-top-rated" aria-label="Next">→</button>
+            <a href="catalog.html?sort=rating" class="btn btn-outline btn-sm" data-i18n="home.section.seeAll">Увесь каталог</a>
+          </div>
+        </div>
+        <div class="games-carousel" id="carousel-top-rated"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="app-footer"></footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/catalog.js"></script>
+</body>
+</html>

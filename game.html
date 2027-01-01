@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameRoulette — Картка гри</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <header id="app-header"></header>
+
+  <main class="section">
+    <div class="container">
+      <div style="margin-bottom: 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+        <a href="catalog.html" class="btn btn-ghost btn-sm" data-i18n="game.backCatalog">← Назад до каталогу</a>
+        <a href="picker.html" class="btn btn-outline btn-sm" data-i18n="nav.picker">Випадкова гра</a>
+      </div>
+
+      <!-- Not Found State -->
+      <div class="game-not-found-box" id="game-not-found" hidden>
+        <h1 data-i18n="game.notFound">Гру не знайдено.</h1>
+        <p data-i18n="game.notFoundDesc">Схоже, такої гри немає в каталозі або посилання застаріло.</p>
+        <div style="display: flex; gap: 12px; flex-wrap: wrap; justify-content: center;">
+          <a href="catalog.html" class="btn btn-primary btn-sm" data-i18n="home.hero.ctaCatalog">Переглянути каталог</a>
+          <a href="picker.html" class="btn btn-outline btn-sm" data-i18n="home.hero.ctaRandom">Обрати випадкову гру</a>
+        </div>
+      </div>
+
+      <!-- Game Details Container -->
+      <article class="game-detail-card" id="game-detail-view" hidden>
+        <div class="game-detail-grid">
+          <div class="game-detail-media">
+            <img id="game-detail-cover" src="img/catan.jpg" alt="" class="game-detail-cover">
+          </div>
+
+          <div class="game-detail-body">
+            <div class="game-detail-top">
+              <span class="badge badge-primary" id="game-detail-category"></span>
+              <div id="game-detail-rating-summary" class="game-rating-summary" hidden></div>
+            </div>
+
+            <h1 id="game-detail-title" class="game-detail-title"></h1>
+            <p id="game-detail-desc" class="game-detail-desc"></p>
+
+            <!-- Specs List -->
+            <dl class="game-specs-list" id="game-detail-specs"></dl>
+
+            <!-- Source Row -->
+            <div class="game-source-row" id="game-detail-source-row">
+              <strong data-i18n="game.source">Джерело</strong>:
+              <span id="game-detail-source-content"></span>
+            </div>
+
+            <!-- Action Buttons (Favorites & Played) -->
+            <div class="game-detail-actions" id="game-detail-actions"></div>
+
+            <!-- Star Rating 1-5 -->
+            <div class="game-rating-box" id="game-rating-box">
+              <div class="game-rating-label" data-i18n="game.yourRating">Твоя оцінка</div>
+              <div id="game-rating-control"></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Comments Section -->
+      <section class="section game-comments-section" id="game-comments-section" hidden>
+        <div class="section-header">
+          <h2 data-i18n="game.comments">Коментарі</h2>
+          <span class="badge" id="game-comments-count">0</span>
+        </div>
+
+        <div id="game-comment-form-wrap"></div>
+        <div id="game-comments-list" class="game-comments-list"></div>
+      </section>
+
+      <!-- Random Picker Section with All Filters -->
+      <section class="section game-picker-section" id="game-picker-section">
+        <div class="section-header">
+          <div>
+            <h2 data-i18n="picker.title">Випадковий вибір гри</h2>
+            <p data-i18n="picker.subtitle">Налаштуй параметри або залиш усе відкритим і натисни кнопку рулетки.</p>
+          </div>
+        </div>
+
+        <form class="picker-filters-card" id="game-picker-form">
+          <div class="picker-filters-grid">
+            <div class="form-group">
+              <label for="gp-category" class="form-label" data-i18n="filter.category">Категорія</label>
+              <select id="gp-category" class="form-select">
+                <option value="all" data-i18n="filter.category.all">Будь-яка</option>
+                <option value="board" data-i18n="filter.category.board">Настільні</option>
+                <option value="pc" data-i18n="filter.category.pc">PC</option>
+                <option value="mobile" data-i18n="filter.category.mobile">Мобільні</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="gp-platform" class="form-label" data-i18n="filter.platform">Платформа</label>
+              <select id="gp-platform" class="form-select">
+                <option value="all" data-i18n="filter.platform.all">Усі платформи</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="gp-genre" class="form-label" data-i18n="filter.genre">Жанр</label>
+              <select id="gp-genre" class="form-select">
+                <option value="all" data-i18n="filter.genre.all">Усі жанри</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="gp-year" class="form-label" data-i18n="filter.year">Рік</label>
+              <select id="gp-year" class="form-select">
+                <option value="all" data-i18n="filter.year.all">Усі роки</option>
+              </select>
+            </div>
+
+            <div class="form-group gp-board-only" hidden>
+              <label for="gp-players" class="form-label" data-i18n="picker.playersCount">Кількість гравців</label>
+              <input type="number" id="gp-players" class="form-control" min="1" max="20" placeholder="Напр. 4" data-i18n-placeholder="picker.playersPlaceholder">
+            </div>
+
+            <div class="form-group gp-board-only" hidden>
+              <label for="gp-max-time" class="form-label" data-i18n="picker.maxTime">Макс. час гри (хв)</label>
+              <input type="number" id="gp-max-time" class="form-control" min="5" max="360" step="5" placeholder="Напр. 45" data-i18n-placeholder="picker.maxTimePlaceholder">
+            </div>
+
+            <div class="form-group gp-board-only" hidden>
+              <label for="gp-min-age" class="form-label" data-i18n="picker.minAge">Мінімальний вік</label>
+              <select id="gp-min-age" class="form-select">
+                <option value="0" data-i18n="picker.age.any">Будь-який</option>
+                <option value="7">7+</option>
+                <option value="8">8+</option>
+                <option value="10">10+</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="picker-filters-footer">
+            <span class="text-muted" id="gp-pool-count"></span>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+              <button type="button" class="btn btn-ghost btn-sm" id="gp-reset-btn" data-i18n="filter.reset">Скинути фільтри</button>
+              <button type="button" class="btn btn-primary btn-sm" id="gp-spin-btn" data-i18n="picker.spin">Крутити рулетку!</button>
+            </div>
+          </div>
+        </form>
+
+        <div class="picker-empty-message" id="gp-empty-box" hidden>
+          <p data-i18n="picker.noMatch">Немає ігор під ці фільтри. Спробуй послабити умови.</p>
+          <button type="button" class="btn btn-outline btn-sm" id="gp-empty-reset" data-i18n="filter.reset">Скинути фільтри</button>
+        </div>
+
+        <div id="gp-result-wrap" class="picker-result-wrap" hidden></div>
+      </section>
+    </div>
+  </main>
+
+  <footer id="app-footer"></footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>

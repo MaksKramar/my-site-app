@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="profile.pageTitle">GameRoulette — Особистий кабінет</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <header id="app-header"></header>
+
+  <main class="section">
+    <div class="container" id="profile-page-root">
+      <!-- Profile Header Banner -->
+      <section class="profile-banner" id="profile-banner" aria-label="User profile summary">
+        <div class="profile-banner-main">
+          <div class="profile-avatar-wrap">
+            <img id="profile-avatar-img" src="img/catan.jpg" alt="Avatar" class="profile-avatar-img">
+          </div>
+          <div class="profile-user-meta">
+            <div class="profile-name-row">
+              <h1 id="profile-display-name" class="profile-name"></h1>
+              <span class="badge badge-primary" id="profile-role-badge"></span>
+            </div>
+            <p id="profile-email-text" class="text-muted"></p>
+          </div>
+        </div>
+
+        <div class="profile-stats-grid" id="profile-stats-grid"></div>
+      </section>
+
+      <!-- Profile Tabs -->
+      <div class="profile-tabs" role="tablist" aria-label="Profile sections">
+        <button type="button" class="profile-tab is-active" data-profile-tab="favorites" role="tab" aria-selected="true" tabindex="0" data-i18n="profile.tab.favorites">
+          Обране
+        </button>
+        <button type="button" class="profile-tab" data-profile-tab="played" role="tab" aria-selected="false" tabindex="-1" data-i18n="profile.tab.played">
+          Зіграні
+        </button>
+        <button type="button" class="profile-tab" data-profile-tab="ratings" role="tab" aria-selected="false" tabindex="-1" data-i18n="profile.tab.ratings">
+          Мої оцінки
+        </button>
+        <button type="button" class="profile-tab" data-profile-tab="history" role="tab" aria-selected="false" tabindex="-1" data-i18n="profile.tab.history">
+          Історія випадкових виборів
+        </button>
+        <button type="button" class="profile-tab" data-profile-tab="settings" role="tab" aria-selected="false" tabindex="-1" data-i18n="profile.tab.settings">
+          Налаштування
+        </button>
+      </div>
+
+      <!-- Tab Panels -->
+      <div class="profile-panel" data-profile-panel="favorites" id="panel-favorites" role="tabpanel"></div>
+      <div class="profile-panel" data-profile-panel="played" id="panel-played" role="tabpanel" hidden></div>
+      <div class="profile-panel" data-profile-panel="ratings" id="panel-ratings" role="tabpanel" hidden></div>
+      <div class="profile-panel" data-profile-panel="history" id="panel-history" role="tabpanel" hidden></div>
+
+      <!-- Settings Panel -->
+      <div class="profile-panel" data-profile-panel="settings" id="panel-settings" role="tabpanel" hidden>
+        <div class="profile-settings-grid">
+          <!-- Profile Details & Avatar Form -->
+          <form class="profile-settings-card" id="profile-info-form">
+            <h2 data-i18n="profile.settings.general">Дані профілю та аватар</h2>
+
+            <div class="profile-avatar-editor">
+              <img id="settings-avatar-preview" src="img/catan.jpg" alt="Preview" class="profile-avatar-preview">
+              <div class="form-group profile-avatar-field">
+                <label for="profile-avatar-file" class="form-label" data-i18n="profile.settings.avatarUpload">Завантажити аватар (зображення)</label>
+                <input type="file" id="profile-avatar-file" class="form-control" accept="image/*">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="profile-username-input" class="form-label" data-i18n="auth.username">Ім’я користувача</label>
+              <input type="text" id="profile-username-input" class="form-control" required>
+            </div>
+
+            <div class="form-group">
+              <label for="profile-lang-select" class="form-label" data-i18n="profile.settings.language">Мова інтерфейсу</label>
+              <select id="profile-lang-select" class="form-select">
+                <option value="uk" data-i18n="profile.lang.uk">Українська (UK)</option>
+                <option value="en" data-i18n="profile.lang.en">English (EN)</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary" data-i18n="profile.settings.saveProfile">
+              Зберегти зміни
+            </button>
+          </form>
+
+          <!-- Change Password Form -->
+          <form class="profile-settings-card" id="profile-password-form">
+            <h2 data-i18n="profile.settings.changePassword">Зміна пароля</h2>
+
+            <div class="form-group">
+              <label for="current-password-input" class="form-label" data-i18n="profile.settings.currentPassword">Поточний пароль</label>
+              <input type="password" id="current-password-input" class="form-control" minlength="6" autocomplete="current-password" required>
+            </div>
+
+            <div class="form-group">
+              <label for="new-password-input" class="form-label" data-i18n="auth.newPassword">Новий пароль</label>
+              <input type="password" id="new-password-input" class="form-control" minlength="6" autocomplete="new-password" required>
+            </div>
+
+            <div class="form-group">
+              <label for="confirm-new-password-input" class="form-label" data-i18n="auth.passwordConfirm">Підтвердження пароля</label>
+              <input type="password" id="confirm-new-password-input" class="form-control" minlength="6" autocomplete="new-password" required>
+            </div>
+
+            <button type="submit" class="btn btn-outline" data-i18n="profile.settings.updatePasswordBtn">
+              Оновити пароль
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="app-footer"></footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/scroll-fade.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>

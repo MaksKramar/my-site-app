@@ -1,0 +1,801 @@
+[
+  {
+    "id": 1,
+    "slug": "catan",
+    "title": "Catan",
+    "category": "board",
+    "description_uk": "Класична економічна стратегія, у якій гравці збирають ресурси, прокладають дороги та будують поселення на острові Катан. Перемагає той, хто першим набере 10 переможних очок через будівництво, розвиток і торгівлю.",
+    "description_en": "A classic economic strategy game where players gather resources, build roads, and establish settlements on the island of Catan. The first player to reach 10 victory points through construction, development, and trade wins.",
+    "genres": [
+      "Strategy",
+      "Economic",
+      "Negotiation"
+    ],
+    "year": 1995,
+    "platforms": [
+      "Tabletop"
+    ],
+    "ageRating": "PEGI 7",
+    "mode": "multiplayer",
+    "cover": "img/catan.jpg",
+    "source": "BoardGameGeek",
+    "sourceUrl": "https://boardgamegeek.com/boardgame/13/catan",
+    "popular": true,
+    "players": "3-4",
+    "playersMin": 3,
+    "playersMax": 4,
+    "timeMin": 60,
+    "timeMax": 120,
+    "ageMin": 10
+  },
+  {
+    "id": 2,
+    "slug": "ticket-to-ride",
+    "title": "Ticket to Ride",
+    "category": "board",
+    "description_uk": "Сімейна пригодницька гра про прокладання залізничних маршрутів між містами. Збирайте карти вагонів, з'єднуйте міста зі своїх квитків призначення та перекривайте шляхи суперникам.",
+    "description_en": "A family railway adventure game about building train routes between cities. Collect train car cards, complete destination tickets, and block opponents' connections.",
+    "genres": [
+      "Family",
+      "Strategy",
+      "Trains"
+    ],
+    "year": 2004,
+    "platforms": [
+      "Tabletop"
+    ],
+    "ageRating": "PEGI 7",
+    "mode": "multiplayer",
+    "cover": "img/ticket-to-ride.jpg",
+    "source": "BoardGameGeek",
+    "sourceUrl": "https://boardgamegeek.com/boardgame/9209/ticket-to-ride",
+    "popular": true,
+    "players": "2-5",
+    "playersMin": 2,
+    "playersMax": 5,
+    "timeMin": 30,
+    "timeMax": 60,
+    "ageMin": 8
+  },
+  {
+    "id": 3,
+    "slug": "carcassonne",
+    "title": "Carcassonne",
+    "category": "board",
+    "description_uk": "Тактильна гра з викладання тайлів, у якій учасники формують середньовічний ландшафт із міст, доріг, монастирів і полів. Розміщуючи підданих (міплів), гравці отримують очки за завершені об'єкти.",
+    "description_en": "A tile-placement game where players build a medieval landscape of cities, roads, monasteries, and fields. By deploying followers (meeples), players score points for completed features.",
+    "genres": [
+      "Tile Placement",
+      "Family",
+      "Strategy"
+    ],
+    "year": 2000,
+    "platforms": [
+      "Tabletop"
+    ],
+    "ageRating": "PEGI 7",
+    "mode": "multiplayer",
+    "cover": "img/carcassonne.jpg",
+    "source": "BoardGameGeek",
+    "sourceUrl": "https://boardgamegeek.com/boardgame/822/carcassonne",
+    "popular": true,
+    "players": "2-5",
+    "playersMin": 2,
+    "playersMax": 5,
+    "timeMin": 30,
+    "timeMax": 45,
+    "ageMin": 7
+  },
+  {
+    "id": 4,
+    "slug": "pandemic",
+    "title": "Pandemic",
+    "category": "board",
+    "description_uk": "Кооперативна гра, де команда фахівців бореться зі спалахами чотирьох небезпечних хвороб по всьому світу. Гравці об'єднують унікальні ролі та зусилля, щоб стримати епідемії й винайти ліки до поразки.",
+    "description_en": "A cooperative game where a team of specialists fights outbreaks of four deadly diseases across the globe. Players combine unique roles and actions to contain epidemics and discover cures before losing.",
+    "genres": [
+      "Cooperative",
+      "Strategy",
+      "Medical"
+    ],
+    "year": 2008,
+    "platforms": [
+      "Tabletop"
+    ],
+    "ageRating": "PEGI 7",
+    "mode": "multiplayer",
+    "cover": "img/pandemic.jpg",
+    "source": "BoardGameGeek",
+    "sourceUrl": "https://boardgamegeek.com/boardgame/30549/pandemic",
+    "popular": true,
+    "players": "2-4",
+    "playersMin": 2,
+    "playersMax": 4,
+    "timeMin": 45,
+    "timeMax": 45,
+    "ageMin": 8
+  },
+  {
+    "id": 5,
+    "slug": "dixit",
+    "title": "Dixit",
+    "category": "board",
+    "description_uk": "Асоціативна гра для компанії з картками, прикрашеними казковими та сюрреалістичними ілюстраціями. Оповідач загадує підказку до карти так, щоб її впізнали не всі й не ніхто.",
+    "description_en": "A party association game featuring cards illustrated with dreamlike and surreal artwork. The storyteller gives a clue for a card so that some, but not all or none, of the other players guess it.",
+    "genres": [
+      "Party Game",
+      "Creative",
+      "Family"
+    ],
+    "year": 2008,
+    "platforms": [
+      "Tabletop"
+    ],
+    "ageRating": "PEGI 3",
+    "mode": "multiplayer",
+    "cover": "img/dixit.jpg",
+    "source": "BoardGameGeek",
+    "sourceUrl": "https://boardgamegeek.com/boardgame/39856/dixit",
+    "popular": true,
+    "players": "3-6",
+    "playersMin": 3,
+    "playersMax": 6,
+    "timeMin": 30,
+    "timeMax": 30,
+    "ageMin": 8
+  },
+  {
+    "id": 6,
+    "slug": "codenames",
+    "title": "Codenames",
+    "category": "board",
+    "description_uk": "Командна гра на дедукцію та асоціації, де капітани дають однослівні підказки з числом для відкриття слів своєї команди. Помилка може привести до слів суперників або до миттєвого програшу через слово-вбивцю.",
+    "description_en": "A team deduction and word-association game where spymasters give one-word clues and a number to help teammates uncover their agents. Guessing wrong can help rivals or trigger an instant loss via the assassin word.",
+    "genres": [
+      "Party Game",
+      "Deduction",
+      "Word Game"
+    ],
+    "year": 2015,
+    "platforms": [
+      "Tabletop"
+    ],
+    "ageRating": "PEGI 12",
+    "mode": "multiplayer",
+    "cover": "img/codenames.jpg",
+    "source": "BoardGameGeek",
+    "sourceUrl": "https://boardgamegeek.com/boardgame/178900/codenames",
+    "popular": true,
+    "players": "2-8",
+    "playersMin": 2,
+    "playersMax": 8,
+    "timeMin": 15,
+    "timeMax": 15,
+    "ageMin": 10
+  },
+  {
+    "id": 7,
+    "slug": "azul",
+    "title": "Azul",
+    "category": "board",
+    "description_uk": "Абстрактна стратегічна гра про оздоблення стін королівського палацу в Еворі кольоровою плиткою. Гравці по черзі забирають плитки з фабрик і продумують розміщення, щоб уникнути штрафів.",
+    "description_en": "An abstract strategy game about decorating the walls of the royal palace of Evora with colorful tiles. Players draft tiles from factory displays and plan placements carefully to maximize points and avoid penalties.",
+    "genres": [
+      "Abstract Strategy",
+      "Pattern Building",
+      "Family"
+    ],
+    "year": 2017,
+    "platforms": [
+      "Tabletop"
+    ],
+    "ageRating": "PEGI 3",
+    "mode": "multiplayer",
+    "cover": "img/azul.jpg",
+    "source": "BoardGameGeek",
+    "sourceUrl": "https://boardgamegeek.com/boardgame/230802/azul",
+    "popular": true,
+    "players": "2-4",
+    "playersMin": 2,
+    "playersMax": 4,
+    "timeMin": 30,
+    "timeMax": 45,
+    "ageMin": 8
+  },
+  {
+    "id": 8,
+    "slug": "7-wonders",
+    "title": "7 Wonders",
+    "category": "board",
+    "description_uk": "Швидка цивілізаційна гра на драфті карт, у якій гравці розвивають античну державу та зводять одне із семи чудес світу. Протягом трьох епох учасники розбудовують науку, культуру, торгівлю й армію.",
+    "description_en": "A fast-paced card-drafting civilization game where players lead an ancient city and construct one of the Seven Wonders of the World. Across three ages, players balance science, culture, commerce, and military strength.",
+    "genres": [
+      "Card Drafting",
+      "Civilization",
+      "Strategy"
+    ],
+    "year": 2010,
+    "platforms": [
+      "Tabletop"
+    ],
+    "ageRating": "PEGI 7",
+    "mode": "multiplayer",
+    "cover": "img/7-wonders.jpg",
+    "source": "BoardGameGeek",
+    "sourceUrl": "https://boardgamegeek.com/boardgame/68448/7-wonders",
+    "popular": false,
+    "players": "2-7",
+    "playersMin": 2,
+    "playersMax": 7,
+    "timeMin": 30,
+    "timeMax": 30,
+    "ageMin": 10
+  },
+  {
+    "id": 9,
+    "slug": "splendor",
+    "title": "Splendor",
+    "category": "board",
+    "description_uk": "Динамічна гра про гільдію торговців дорогоцінним камінням епохи Відродження. Гравці збирають жетони самоцвітів, купують карти шахт і залучають прихильність вельмож.",
+    "description_en": "A crisp engine-building game about Renaissance gem merchants acquiring mines, transportation, and shops. Players collect gem tokens, purchase development cards, and attract visits from nobles.",
+    "genres": [
+      "Engine Building",
+      "Economic",
+      "Strategy"
+    ],
+    "year": 2014,
+    "platforms": [
+      "Tabletop"
+    ],
+    "ageRating": "PEGI 3",
+    "mode": "multiplayer",
+    "cover": "img/splendor.jpg",
+    "source": "BoardGameGeek",
+    "sourceUrl": "https://boardgamegeek.com/boardgame/148228/splendor",
+    "popular": false,
+    "players": "2-4",
+    "playersMin": 2,
+    "playersMax": 4,
+    "timeMin": 30,
+    "timeMax": 30,
+    "ageMin": 10
+  },
+  {
+    "id": 10,
+    "slug": "monopoly",
+    "title": "Monopoly",
+    "category": "board",
+    "description_uk": "Культова економічна гра про купівлю нерухомості, зведення будинків і готелів та збір ренти з опонентів. Мета полягає в тому, щоб накопичити капітал і довести суперників до банкрутства.",
+    "description_en": "An iconic economic game centered on buying properties, building houses and hotels, and collecting rent from rivals. The goal is to grow your fortune and drive opponents into bankruptcy.",
+    "genres": [
+      "Economic",
+      "Family",
+      "Negotiation"
+    ],
+    "year": 1935,
+    "platforms": [
+      "Tabletop"
+    ],
+    "ageRating": "PEGI 3",
+    "mode": "multiplayer",
+    "cover": "img/monopoly.jpg",
+    "source": "BoardGameGeek",
+    "sourceUrl": "https://boardgamegeek.com/boardgame/1406/monopoly",
+    "popular": false,
+    "players": "2-6",
+    "playersMin": 2,
+    "playersMax": 6,
+    "timeMin": 60,
+    "timeMax": 180,
+    "ageMin": 8
+  },
+  {
+    "id": 11,
+    "slug": "minecraft",
+    "title": "Minecraft",
+    "category": "pc",
+    "description_uk": "Культова пісочниця у процедурно згенерованому блоковому світі, де можна виживати, досліджувати печери та будувати будь-які споруди. Підтримує одиночну гру, кооператив і масштабні багатокористувацькі сервери.",
+    "description_en": "An iconic sandbox game set in a procedurally generated block world where players survive, explore caves, and build creations of any scale. It supports solo play, cooperative adventures, and large multiplayer servers.",
+    "genres": [
+      "Sandbox",
+      "Survival",
+      "Adventure"
+    ],
+    "year": 2011,
+    "platforms": [
+      "PC",
+      "Android",
+      "iOS",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "ageRating": "PEGI 7",
+    "mode": "both",
+    "cover": "img/minecraft.jpg",
+    "source": "RAWG",
+    "sourceUrl": "https://rawg.io/games/minecraft",
+    "popular": true
+  },
+  {
+    "id": 12,
+    "slug": "the-witcher-3-wild-hunt",
+    "title": "The Witcher 3: Wild Hunt",
+    "category": "pc",
+    "description_uk": "Масштабна рольова гра у відкритому світі про відьмака Ґеральта з Рівії, який шукає свою прийомну доньку на тлі війни та навали Дикого Гону. Відрізняється глибоким сюжетом, побічними історіями та тактичними боями з чудовиськами.",
+    "description_en": "A sprawling open-world action RPG following monster hunter Geralt of Rivia as he searches for his adopted daughter amid war and the Wild Hunt. Known for rich storytelling, memorable side quests, and monster contracts.",
+    "genres": [
+      "RPG",
+      "Action",
+      "Adventure"
+    ],
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "ageRating": "PEGI 18",
+    "mode": "singleplayer",
+    "cover": "img/the-witcher-3-wild-hunt.jpg",
+    "source": "RAWG",
+    "sourceUrl": "https://rawg.io/games/the-witcher-3-wild-hunt",
+    "popular": true
+  },
+  {
+    "id": 13,
+    "slug": "counter-strike-2",
+    "title": "Counter-Strike 2",
+    "category": "pc",
+    "description_uk": "Змагальний тактичний шутер від першої особи, у якому команди спецназу та терористів змагаються в раундах із замінуванням або знешкодженням вибухівки. Ключову роль відіграють точність стрільби, економіка раундів і командна координація.",
+    "description_en": "A competitive tactical first-person shooter where Counter-Terrorists and Terrorists clash in objective rounds centered on planting or defusing the bomb. Precision gunplay, round economy, and teamwork define every match.",
+    "genres": [
+      "Shooter",
+      "Tactical",
+      "Multiplayer"
+    ],
+    "year": 2023,
+    "platforms": [
+      "PC"
+    ],
+    "ageRating": "PEGI 18",
+    "mode": "multiplayer",
+    "cover": "img/counter-strike-2.jpg",
+    "source": "RAWG",
+    "sourceUrl": "https://rawg.io/games/counter-strike-2",
+    "popular": true
+  },
+  {
+    "id": 14,
+    "slug": "dota-2",
+    "title": "Dota 2",
+    "category": "pc",
+    "description_uk": "Командна гра в жанрі MOBA у форматі п'ять на п'ять, де гравці керують героями з унікальними здібностями задля знищення ворожого Трона. Вимагає стратегічного мислення, контролю карти та злагодженої взаємодії впродовж матчу.",
+    "description_en": "A five-versus-five MOBA where players command distinct heroes with unique abilities to destroy the opposing Ancient. Success relies on map awareness, itemization, strategic planning, and team coordination.",
+    "genres": [
+      "MOBA",
+      "Strategy",
+      "Multiplayer"
+    ],
+    "year": 2013,
+    "platforms": [
+      "PC"
+    ],
+    "ageRating": "PEGI 12",
+    "mode": "multiplayer",
+    "cover": "img/dota-2.jpg",
+    "source": "RAWG",
+    "sourceUrl": "https://rawg.io/games/dota-2",
+    "popular": true
+  },
+  {
+    "id": 15,
+    "slug": "gta-v",
+    "title": "Grand Theft Auto V",
+    "category": "pc",
+    "description_uk": "Екшн-пригода у відкритому світі штату Сан-Андреас і мегаполіса Лос-Сантос, де сюжет переплітає долі трьох головних героїв. Поєднує динамічні місії, вільне дослідження та багатокористувацький режим GTA Online.",
+    "description_en": "An open-world action-adventure set across San Andreas and the city of Los Santos, following the intertwined lives of three protagonists. It blends story missions, free exploration, and the expansive GTA Online mode.",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Open World"
+    ],
+    "year": 2013,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "ageRating": "PEGI 18",
+    "mode": "both",
+    "cover": "img/gta-v.jpg",
+    "source": "RAWG",
+    "sourceUrl": "https://rawg.io/games/grand-theft-auto-v",
+    "popular": true
+  },
+  {
+    "id": 16,
+    "slug": "cyberpunk-2077",
+    "title": "Cyberpunk 2077",
+    "category": "pc",
+    "description_uk": "Рольова гра від першої особи у футуристичному Найт-Сіті, де найманець V шукає спосіб позбутися небезпечного біочипа. Пропонує кібернетичні імпланти, різні стилі проходження та розгалужені сюжетні рішення.",
+    "description_en": "A first-person RPG set in the futuristic metropolis of Night City, where mercenary V hunts for a way to survive a dangerous biochip. Players customize cyberware, choose varied playstyles, and shape branching storylines.",
+    "genres": [
+      "RPG",
+      "Action",
+      "Sci-Fi"
+    ],
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "ageRating": "PEGI 18",
+    "mode": "singleplayer",
+    "cover": "img/cyberpunk-2077.jpg",
+    "source": "RAWG",
+    "sourceUrl": "https://rawg.io/games/cyberpunk-2077",
+    "popular": false
+  },
+  {
+    "id": 17,
+    "slug": "stardew-valley",
+    "title": "Stardew Valley",
+    "category": "pc",
+    "description_uk": "Затишний симулятор фермерського життя, у якому гравець відновлює занедбану дідусеву ферму в долині Стардью. Окрім вирощування врожаю та тваринництва, тут є риболовля, шахти, крафт і дружба з мешканцями містечка.",
+    "description_en": "A cozy farming life sim where you restore an overgrown family farm in Stardew Valley. Alongside crops and livestock, you can fish, delve into mines, craft items, and build relationships with townsfolk.",
+    "genres": [
+      "Simulation",
+      "RPG",
+      "Indie"
+    ],
+    "year": 2016,
+    "platforms": [
+      "PC",
+      "Android",
+      "iOS",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "ageRating": "PEGI 12",
+    "mode": "both",
+    "cover": "img/stardew-valley.jpg",
+    "source": "RAWG",
+    "sourceUrl": "https://rawg.io/games/stardew-valley",
+    "popular": true
+  },
+  {
+    "id": 18,
+    "slug": "portal-2",
+    "title": "Portal 2",
+    "category": "pc",
+    "description_uk": "Головоломка від першої особи з портальною гарматою в науковому комплексі Aperture Science, наповнена дотепним гумором. Має як захопливу сюжетну кампанію, так і окремий кооперативний режим для двох гравців.",
+    "description_en": "A first-person puzzle game built around portal physics inside the Aperture Science facility, driven by sharp dark humor. It features both a single-player story campaign and a dedicated two-player co-op campaign.",
+    "genres": [
+      "Puzzle",
+      "Platformer",
+      "Sci-Fi"
+    ],
+    "year": 2011,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "ageRating": "PEGI 12",
+    "mode": "both",
+    "cover": "img/portal-2.jpg",
+    "source": "RAWG",
+    "sourceUrl": "https://rawg.io/games/portal-2",
+    "popular": false
+  },
+  {
+    "id": 19,
+    "slug": "terraria",
+    "title": "Terraria",
+    "category": "pc",
+    "description_uk": "Двовимірна пригодницька пісочниця з дослідженням підземель, видобутком ресурсів, будівництвом і битвами з босами. Світ сповнений біомів, рідкісної зброї та подій, що ускладнюються в міру прогресу.",
+    "description_en": "A 2D action-adventure sandbox focused on digging, crafting, building, and confronting challenging bosses. Its world packs diverse biomes, hundreds of weapons, and escalating events as you progress.",
+    "genres": [
+      "Sandbox",
+      "Adventure",
+      "Action"
+    ],
+    "year": 2011,
+    "platforms": [
+      "PC",
+      "Android",
+      "iOS",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "ageRating": "PEGI 12",
+    "mode": "both",
+    "cover": "img/terraria.jpg",
+    "source": "RAWG",
+    "sourceUrl": "https://rawg.io/games/terraria",
+    "popular": false
+  },
+  {
+    "id": 20,
+    "slug": "hollow-knight",
+    "title": "Hollow Knight",
+    "category": "pc",
+    "description_uk": "Атмосферний метроїдванія-екшн у підземному королівстві комах Халлоунест із мальованою графікою та меланхолійною музикою. Гравець досліджує взаємопов'язані локації, відкриває нові здібності та долає складних босів.",
+    "description_en": "An atmospheric hand-drawn metroidvania set in the ruined insect kingdom of Hallownest with haunting music and tight controls. Players explore interconnected caverns, unlock abilities, and master demanding boss fights.",
+    "genres": [
+      "Metroidvania",
+      "Action",
+      "Indie"
+    ],
+    "year": 2017,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "ageRating": "PEGI 7",
+    "mode": "singleplayer",
+    "cover": "img/hollow-knight.jpg",
+    "source": "RAWG",
+    "sourceUrl": "https://rawg.io/games/hollow-knight",
+    "popular": false
+  },
+  {
+    "id": 21,
+    "slug": "subway-surfers",
+    "title": "Subway Surfers",
+    "category": "mobile",
+    "description_uk": "Динамічний нескінченний ранер, де гравець мчить залізничними коліями, ухиляється від потягів і перешкод та тікає від інспектора з псом. Під час забігів можна збирати монети, ключі й підсилювачі.",
+    "description_en": "A fast-paced endless runner where you dash along railway tracks, dodge trains and obstacles, and stay ahead of the inspector and his dog. Runs reward quick reflexes with coins, keys, and power-ups.",
+    "genres": [
+      "Arcade",
+      "Runner",
+      "Casual"
+    ],
+    "year": 2012,
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "ageRating": "PEGI 7",
+    "mode": "singleplayer",
+    "cover": "img/subway-surfers.jpg",
+    "source": "RAWG",
+    "sourceUrl": "https://rawg.io/games/subway-surfers",
+    "popular": true
+  },
+  {
+    "id": 22,
+    "slug": "clash-royale",
+    "title": "Clash Royale",
+    "category": "mobile",
+    "description_uk": "Змагальна стратегія в реальному часі з елементами карткової гри, де суперники стикаються на арені один на один або в дуетах. Гравці розігрують війська, заклинання й будівлі, щоб зруйнувати більше веж опонента.",
+    "description_en": "A competitive real-time strategy card game where players duel head-to-head or in 2v2 battles across arenas. You deploy troops, spells, and buildings to destroy more opponent towers than they destroy of yours.",
+    "genres": [
+      "Strategy",
+      "Card Game",
+      "Multiplayer"
+    ],
+    "year": 2016,
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "ageRating": "PEGI 7",
+    "mode": "multiplayer",
+    "cover": "img/clash-royale.jpg",
+    "source": "RAWG",
+    "sourceUrl": "https://rawg.io/games/clash-royale",
+    "popular": true
+  },
+  {
+    "id": 23,
+    "slug": "brawl-stars",
+    "title": "Brawl Stars",
+    "category": "mobile",
+    "description_uk": "Швидкий багатокористувацький екшн із видом зверху та короткими сесіями в різних режимах — від захоплення кристалів до зіткнення. Кожен боєць має власну зброю, суперздібність і стиль гри.",
+    "description_en": "A fast-paced top-down multiplayer brawler built around quick matches across modes like Gem Grab, Brawl Ball, and Showdown. Each Brawler brings a distinct attack, super ability, and playstyle.",
+    "genres": [
+      "Action",
+      "Shooter",
+      "Multiplayer"
+    ],
+    "year": 2018,
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "ageRating": "PEGI 7",
+    "mode": "multiplayer",
+    "cover": "img/brawl-stars.jpg",
+    "source": "RAWG",
+    "sourceUrl": "https://rawg.io/games/brawl-stars",
+    "popular": true
+  },
+  {
+    "id": 24,
+    "slug": "among-us",
+    "title": "Among Us",
+    "category": "mobile",
+    "description_uk": "Соціальна гра на обман і дедукцію для компанії, де екіпаж виконує завдання на кораблі чи базі, а зрадники таємно саботують процеси й усувають гравців. Під час обговорень учасники сперечаються та голосують, кого викинути.",
+    "description_en": "A social deduction party game where crewmates complete tasks aboard a ship or base while impostors covertly sabotage systems and eliminate crew. Emergency meetings spark debates and votes to eject suspects.",
+    "genres": [
+      "Party Game",
+      "Strategy",
+      "Multiplayer"
+    ],
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "Android",
+      "iOS",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "ageRating": "PEGI 7",
+    "mode": "multiplayer",
+    "cover": "img/among-us.jpg",
+    "source": "RAWG",
+    "sourceUrl": "https://rawg.io/games/among-us",
+    "popular": true
+  },
+  {
+    "id": 25,
+    "slug": "genshin-impact",
+    "title": "Genshin Impact",
+    "category": "mobile",
+    "description_uk": "Рольова гра у відкритому фентезі-світі Тейват із бойовою системою на основі стихійних реакцій і загону персонажів. Пропонує дослідження регіонів, сюжетні квести, кооператив і регулярні оновлення.",
+    "description_en": "An open-world action RPG set in the fantasy world of Teyvat, featuring party swaps and elemental reaction combat. Players explore diverse regions, follow story quests, team up in co-op, and experience regular updates.",
+    "genres": [
+      "RPG",
+      "Action",
+      "Adventure"
+    ],
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "Android",
+      "iOS",
+      "PlayStation",
+      "Xbox"
+    ],
+    "ageRating": "PEGI 12",
+    "mode": "both",
+    "cover": "img/genshin-impact.jpg",
+    "source": "RAWG",
+    "sourceUrl": "https://rawg.io/games/genshin-impact",
+    "popular": true
+  },
+  {
+    "id": 26,
+    "slug": "pokemon-go",
+    "title": "Pokemon GO",
+    "category": "mobile",
+    "description_uk": "Гра з доповненою реальністю та геолокацією, яка спонукає гравців прогулюватися вулицями, шукати покемонів і відвідувати покестопи. Включає тренування команди, рейди та бої з іншими тренерами.",
+    "description_en": "An augmented-reality location game that encourages players to explore real-world neighborhoods to catch Pokémon and visit PokéStops. It includes gym battles, raids, and PvP matches against other trainers.",
+    "genres": [
+      "Adventure",
+      "RPG",
+      "Multiplayer"
+    ],
+    "year": 2016,
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "ageRating": "PEGI 3",
+    "mode": "multiplayer",
+    "cover": "img/pokemon-go.jpg",
+    "source": "RAWG",
+    "sourceUrl": "https://rawg.io/games/pokemon-go",
+    "popular": false
+  },
+  {
+    "id": 27,
+    "slug": "monument-valley",
+    "title": "Monument Valley",
+    "category": "mobile",
+    "description_uk": "Медитативна головоломка в архітектурному світі неможливих фігур та оптичних ілюзій, натхненному роботами Ешера. Гравець допомагає принцесі Іді пройти крізь геометричні монументи, повертаючи сходи й платформи.",
+    "description_en": "A meditative puzzle game set in a world of impossible architecture and optical illusions inspired by M. C. Escher. You guide Princess Ida through sculptural monuments by rotating staircases, shifting pillars, and bending perspective.",
+    "genres": [
+      "Puzzle",
+      "Indie",
+      "Adventure"
+    ],
+    "year": 2014,
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "ageRating": "PEGI 3",
+    "mode": "singleplayer",
+    "cover": "img/monument-valley.jpg",
+    "source": "RAWG",
+    "sourceUrl": "https://rawg.io/games/monument-valley",
+    "popular": false
+  },
+  {
+    "id": 28,
+    "slug": "candy-crush-saga",
+    "title": "Candy Crush Saga",
+    "category": "mobile",
+    "description_uk": "Популярна головоломка «три в ряд» із тисячами рівнів, де потрібно міняти місцями цукерки для створення комбінацій і досягнення цілей. Спеціальні солодощі та бустери допомагають долати складні перешкоди.",
+    "description_en": "A popular match-three puzzle game spanning thousands of levels where swapping candies creates combos and clears stage goals. Special candies and boosters help players overcome tricky obstacles and limits.",
+    "genres": [
+      "Puzzle",
+      "Casual"
+    ],
+    "year": 2012,
+    "platforms": [
+      "PC",
+      "Android",
+      "iOS"
+    ],
+    "ageRating": "PEGI 3",
+    "mode": "singleplayer",
+    "cover": "img/candy-crush-saga.jpg",
+    "source": "RAWG",
+    "sourceUrl": "https://rawg.io/games/candy-crush-saga",
+    "popular": false
+  },
+  {
+    "id": 29,
+    "slug": "roblox",
+    "title": "Roblox",
+    "category": "mobile",
+    "description_uk": "Онлайн-платформа та ігровий простір із мільйонами користувацьких режимів найрізноманітніших жанрів — від смуг перешкод до симуляторів і рольових світів. Дозволяє грати разом із друзями та створювати власні проєкти.",
+    "description_en": "An online creation and gaming platform hosting millions of user-made experiences across obbies, simulators, shooters, and roleplay worlds. Players can jump into games with friends or build their own worlds.",
+    "genres": [
+      "Sandbox",
+      "Adventure",
+      "Multiplayer"
+    ],
+    "year": 2006,
+    "platforms": [
+      "PC",
+      "Android",
+      "iOS",
+      "PlayStation",
+      "Xbox"
+    ],
+    "ageRating": "PEGI 7",
+    "mode": "multiplayer",
+    "cover": "img/roblox.jpg",
+    "source": "RAWG",
+    "sourceUrl": "https://rawg.io/games/roblox",
+    "popular": true
+  },
+  {
+    "id": 30,
+    "slug": "call-of-duty-mobile",
+    "title": "Call of Duty: Mobile",
+    "category": "mobile",
+    "description_uk": "Динамічний мобільний шутер від першої особи з класичними картами та режимами серії, включно з мережевими боями й королівською битвою. Підтримує гнучке налаштування керування, спорядження та зброї.",
+    "description_en": "A fast-paced mobile first-person shooter bringing classic maps and modes from the franchise, including multiplayer matches and battle royale. It offers customizable touch controls, loadouts, and progression.",
+    "genres": [
+      "Shooter",
+      "Action",
+      "Multiplayer"
+    ],
+    "year": 2019,
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "ageRating": "PEGI 16",
+    "mode": "multiplayer",
+    "cover": "img/call-of-duty-mobile.jpg",
+    "source": "RAWG",
+    "sourceUrl": "https://rawg.io/games/call-of-duty-mobile",
+    "popular": true
+  }
+]

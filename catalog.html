@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameRoulette — Каталог ігор</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <header id="app-header"></header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-header" style="margin-bottom: 20px;">
+        <div>
+          <h1 data-i18n="catalog.title">Каталог ігор</h1>
+          <p data-i18n="catalog.subtitle">Шукай за назвою, фільтруй за платформою, жанром, роком або оцінкою.</p>
+        </div>
+        <a href="picker.html" class="btn btn-primary btn-sm" data-i18n="home.hero.ctaRandom">Обрати випадкову гру</a>
+      </div>
+
+      <!-- Catalog Filters & Sorting -->
+      <form class="catalog-filters-card" id="catalog-filters-form">
+        <div class="catalog-filters-top">
+          <div class="form-group catalog-search-group">
+            <label for="catalog-search" class="form-label" data-i18n="filter.searchLabel">Пошук за назвою</label>
+            <input
+              type="search"
+              id="catalog-search"
+              class="form-control"
+              placeholder="Пошук гри за назвою..."
+              data-i18n-placeholder="filter.search"
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="catalog-category" class="form-label" data-i18n="filter.category">Категорія</label>
+            <select id="catalog-category" class="form-select">
+              <option value="all" data-i18n="filter.category.all">Будь-яка</option>
+              <option value="board" data-i18n="filter.category.board">Настільні</option>
+              <option value="pc" data-i18n="filter.category.pc">PC</option>
+              <option value="mobile" data-i18n="filter.category.mobile">Мобільні</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="catalog-platform" class="form-label" data-i18n="filter.platform">Платформа</label>
+            <select id="catalog-platform" class="form-select">
+              <option value="all" data-i18n="filter.platform.all">Усі платформи</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="catalog-genre" class="form-label" data-i18n="filter.genre">Жанр</label>
+            <select id="catalog-genre" class="form-select">
+              <option value="all" data-i18n="filter.genre.all">Усі жанри</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="catalog-year" class="form-label" data-i18n="filter.year">Рік</label>
+            <select id="catalog-year" class="form-select">
+              <option value="all" data-i18n="filter.year.all">Усі роки</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="catalog-sort" class="form-label" data-i18n="filter.sort">Сортування</label>
+            <select id="catalog-sort" class="form-select">
+              <option value="titleAsc" data-i18n="filter.sort.titleAsc">Назва (А–Я / A–Z)</option>
+              <option value="titleDesc" data-i18n="filter.sort.titleDesc">Назва (Я–А / Z–A)</option>
+              <option value="yearDesc" data-i18n="filter.sort.newest">Рік (спочатку новіші)</option>
+              <option value="yearAsc" data-i18n="filter.sort.oldest">Рік (спочатку старіші)</option>
+              <option value="ratingDesc" data-i18n="filter.sort.rating">Рейтинг (за спаданням)</option>
+              <option value="ratingAsc" data-i18n="filter.sort.ratingAsc">Рейтинг (за зростанням)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Board-only filters -->
+        <div class="catalog-board-filters" id="catalog-board-filters" hidden>
+          <div class="form-group">
+            <label for="catalog-players" class="form-label" data-i18n="picker.playersCount">Кількість гравців</label>
+            <input
+              type="number"
+              id="catalog-players"
+              class="form-control"
+              min="1"
+              max="20"
+              placeholder="Напр. 4"
+              data-i18n-placeholder="picker.playersPlaceholder"
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="catalog-max-time" class="form-label" data-i18n="picker.maxTime">Макс. час гри (хв)</label>
+            <input
+              type="number"
+              id="catalog-max-time"
+              class="form-control"
+              min="5"
+              max="360"
+              step="5"
+              placeholder="Напр. 45"
+              data-i18n-placeholder="picker.maxTimePlaceholder"
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="catalog-min-age" class="form-label" data-i18n="picker.minAge">Мінімальний вік</label>
+            <select id="catalog-min-age" class="form-select">
+              <option value="0" data-i18n="picker.age.any">Будь-який</option>
+              <option value="7">7+</option>
+              <option value="8">8+</option>
+              <option value="10">10+</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="catalog-filters-footer">
+          <div class="catalog-summary">
+            <span data-i18n="catalog.found">Знайдено ігор</span>:
+            <strong id="catalog-total-count">0</strong>
+          </div>
+          <button type="button" class="btn btn-outline btn-sm" id="catalog-reset-btn" data-i18n="filter.reset">
+            Скинути фільтри
+          </button>
+        </div>
+      </form>
+
+      <!-- Empty State -->
+      <div class="catalog-empty-box" id="catalog-empty-box" hidden>
+        <p data-i18n="catalog.empty">За вибраними фільтрами ігор не знайдено.</p>
+        <button type="button" class="btn btn-primary btn-sm" id="catalog-empty-reset" data-i18n="filter.reset">
+          Скинути фільтри
+        </button>
+      </div>
+
+      <!-- Cards Grid (12 per page) -->
+      <div class="catalog-grid" id="catalog-grid"></div>
+
+      <!-- Pagination -->
+      <nav class="catalog-pagination" id="catalog-pagination" aria-label="Pagination"></nav>
+    </div>
+  </main>
+
+  <footer id="app-footer"></footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/catalog.js"></script>
+</body>
+</html>
